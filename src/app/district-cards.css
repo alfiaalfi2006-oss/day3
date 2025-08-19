@@ -1,0 +1,7 @@
+.card-img-top {
+  max-height: 180px;
+  object-fit: cover;
+}
+.card {
+  border-radius: 12px;
+}

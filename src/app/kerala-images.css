@@ -1,0 +1,9 @@
+.img-fluid {
+  max-height: 220px;
+  object-fit: cover;
+}
+.text-center {
+  text-align: center;
+  margin-left: 150px;
+  margin-right: 150px;
+}

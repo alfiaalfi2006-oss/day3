@@ -1,0 +1,19 @@
+<div class="container my-5" *ngIf="district">
+  <div class="row">
+    <div class="col-md-6">
+      <img [src]="district.image" class="img-fluid rounded shadow" [alt]="district.name">
+    </div>
+    <div class="col-md-6">
+      <h2>{{ district.name }}</h2>
+      <p class="lead">{{ district.info }}</p>
+      <hr>
+      <h5>More Details</h5>
+      <p>{{ district.more }}</p>
+      <a class="btn btn-secondary mt-3" routerLink="/">Back to Home</a>
+    </div>
+  </div>
+</div>
+<div class="container my-5" *ngIf="!district">
+  <h3>District not found.</h3>
+  <a class="btn btn-secondary mt-3" routerLink="/">Back to Home</a>
+</div>

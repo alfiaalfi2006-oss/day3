@@ -1,0 +1,15 @@
+<div class="container my-5">
+  <h3 class="mb-4">Kerala Districts</h3>
+  <div class="row g-4">
+    <div class="col-md-4" *ngFor="let district of districts">
+      <div class="card h-100 shadow">
+        <img [src]="district.image" class="card-img-top" [alt]="district.name">
+        <div class="card-body">
+          <h5 class="card-title">{{ district.name }}</h5>
+          <p class="card-text">{{ district.info }}</p>
+          <a class="btn btn-success w-100 mt-2" [routerLink]="['/district', district.name]">Explore More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
